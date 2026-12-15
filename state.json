@@ -4,8 +4,8 @@
   "test/cart.test.ts > applies the discount from the pricing service": {
    "events": [
     {
-     "at": "2026-12-15T05:19:53.989Z",
-     "kind": "failed",
+     "at": "2026-12-15T05:20:39.237Z",
+     "kind": "flaky",
      "sha": "4cc6388678dcac354e51a8da3a9accf8a70f9976",
      "branch": "main",
      "job": "tests/test/Linux/X64",
