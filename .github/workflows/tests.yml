@@ -1,5 +1,5 @@
-# The workflow from flaky-quarantine's Vitest example, with a button to run it by hand.
-# The test job only reads; one small job afterwards writes what the tests saw to the flaky-tests branch.
+# The workflows from flaky-quarantine's Vitest and Playwright examples in one, with a button to run it by hand.
+# The test jobs only read; one small job afterwards writes what the tests saw to the flaky-tests branch.
 name: tests
 
 on:
@@ -12,6 +12,7 @@ permissions:
   contents: read
 
 jobs:
+  # Vitest
   test:
     runs-on: ubuntu-latest
     steps:
@@ -25,8 +26,22 @@ jobs:
           command: npx vitest run
           report: reports/flaky-quarantine.json
 
+  playwright:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - uses: nathaniel-bishop/flaky-quarantine@v0
+        with:
+          command: npx playwright test
+          report: reports/junit.xml
+
   flaky-quarantine:
-    needs: test
+    needs: [test, playwright]
     if: ${{ !cancelled() }} # also, and above all, when the tests failed
     runs-on: ubuntu-latest
     permissions:

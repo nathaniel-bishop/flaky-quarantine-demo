@@ -1,12 +1,14 @@
 {
   "name": "flaky-quarantine-demo",
   "private": true,
-  "description": "One test that is flaky on purpose, to show flaky-quarantine finding and quarantining it.",
+  "description": "Two tests that are flaky on purpose, one in Vitest and one in Playwright, to show flaky-quarantine finding and quarantining them.",
   "type": "module",
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "flaky-quarantine": "^0.3.1",
     "vitest": "^5.1.2"
   }
