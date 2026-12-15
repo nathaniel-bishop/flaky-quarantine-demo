@@ -20,6 +20,28 @@
      "job": "tests/test/Linux/X64",
      "url": "https://github.com/nathaniel-bishop/flaky-quarantine-demo/actions/runs/49471403151",
      "tree": "7a8f149503eb5894d28d2e786d116cb5db6f06f9"
+    },
+    {
+     "at": "2026-12-15T21:37:23.739Z",
+     "kind": "flaky",
+     "sha": "342d25b56c68a4790ec04b379ae3914a5ad1b698",
+     "branch": "playwright",
+     "job": "tests/test/Linux/X64",
+     "url": "https://github.com/nathaniel-bishop/flaky-quarantine-demo/actions/runs/49653337482",
+     "tree": "ae859e30870e5099d808d17f8caf38dee88d2945"
+    }
+   ]
+  },
+  "checkout.spec.ts > [chromium] confirms the payment": {
+   "events": [
+    {
+     "at": "2026-12-15T21:37:23.739Z",
+     "kind": "flaky",
+     "sha": "342d25b56c68a4790ec04b379ae3914a5ad1b698",
+     "branch": "playwright",
+     "job": "tests/playwright/Linux/X64",
+     "url": "https://github.com/nathaniel-bishop/flaky-quarantine-demo/actions/runs/49653337482",
+     "tree": "ae859e30870e5099d808d17f8caf38dee88d2945"
     }
    ]
   }
