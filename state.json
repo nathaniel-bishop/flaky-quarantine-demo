@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "tests": {
+  "test/cart.test.ts > applies the discount from the pricing service": {
+   "events": [
+    {
+     "at": "2026-12-15T05:19:53.989Z",
+     "kind": "failed",
+     "sha": "4cc6388678dcac354e51a8da3a9accf8a70f9976",
+     "branch": "main",
+     "job": "tests/test/Linux/X64",
+     "url": "https://github.com/nathaniel-bishop/flaky-quarantine-demo/actions/runs/49470072328",
+     "tree": "818d5ad192f3fc49de1f8134caae5f315c8a9173"
+    }
+   ]
+  }
+ }
+}
